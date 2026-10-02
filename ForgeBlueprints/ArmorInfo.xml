@@ -1,0 +1,9 @@
+<mod name="ArmorInfo" version="1.0.0" priority="0">
+  <requires installer="&gt;=1.0.0"/>
+
+  <ubMountInBattle unbound="2"
+                   rootElementId="ArmorInfoModElement"
+                   name="unbound2ArmorInfo"
+                   hitTest="true"
+                   after="MainHud"/>
+</mod>
