@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 class EnumX:
     # —————————————————— Tier 10 ——————————————————
 
@@ -13,7 +14,7 @@ class EnumX:
     PASB820 = dict(name='BA Montana', citadel='409-259', bow_st='32', cas='38', cas_deck='38', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB710 = dict(name='Oregon', citadel='297-163', bow_st='32', cas='38', cas_deck='38', outer='38-32', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB930 = dict(name='Rhode Island B', citadel='297-163', bow_st='27', cas='38', cas_deck='38', outer='38-32', dd_cas='0', cas_t='0', bow_st_s='0')
-    PASB730 = dict(name='Wisconsin Golden', citadel='297-163', bow_st='32', cas='38', cas_deck='38', outer='38', dd_cas='0', cas_t='0', bow_st_s='0')
+    PASB940 = dict(name='Wisconsin Golden', citadel='297-163', bow_st='32', cas='38', cas_deck='38', outer='38', dd_cas='0', cas_t='0', bow_st_s='0')
     #           ——————————————————     Japan     ——————————————————
     PJSB018 = dict(name='Yamato', citadel='410', bow_st='32', cas='32', cas_deck='57', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
     PJSB210 = dict(name='Bungo', citadel='343', bow_st='25', cas='32', cas_deck='32', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
@@ -189,6 +190,37 @@ class EnumX:
     PZSD510 = dict(name='LvShun', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PZSD910 = dict(name='LvShun B', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
 
+    # Verified ship data for client 15.11
+    PASB740 = dict(name='New Jersey', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PASB950 = dict(name='New Jersey BF', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PASD910 = dict(name='Somers G', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PASS210 = dict(name='Balao', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PASS510 = dict(name='Gato', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PASS710 = dict(name='Archerfish', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PBSB920 = dict(name='Conqueror CLR', citadel='406-279', bow_st='32', cas='32', cas_deck='32', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PBSS110 = dict(name='Thrasher', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PBSS710 = dict(name='Seal', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PFSC720 = dict(name='Latouche-Tréville', citadel='0', bow_st='25', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PFSS710 = dict(name='Surcouf', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PGSS210 = dict(name='U-2501', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PGSS510 = dict(name='U-4501', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PHSS710 = dict(name='Tonijn', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PISS110 = dict(name='Pietro Calvi', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSB730 = dict(name='Tōgasa', citadel='0', bow_st='25', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSB910 = dict(name='Tōgasa G', citadel='0', bow_st='25', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSS720 = dict(name="I-56 '44", citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSS820 = dict(name="BA Arona's Whale", citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSB720 = dict(name='Rodina', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSB910 = dict(name='Rodina G', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSS110 = dict(name='K-1', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PVSC710 = dict(name='Almte. Irízar', citadel='0', bow_st='0', cas='25', cas_deck='30', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PVSD010 = dict(name='20 de Julio', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSC010 = dict(name='Vanadis', citadel='140', bow_st='0', cas='30', cas_deck='30', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSD920 = dict(name='Oväsen', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSS710 = dict(name='Orzeł', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PZSC730 = dict(name='Taejong', citadel='95', bow_st='16', cas='32', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PZSC910 = dict(name='Incheon B', citadel='152-102', bow_st='25', cas='30', cas_deck='30', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+
 
 class EnumIX:
 
@@ -289,9 +321,9 @@ class EnumIX:
     PJSC719 = dict(name='Chikuma II', citadel='145-100', bow_st='25', cas='27', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PJSC729 = dict(name='Chikuma Gold', citadel='145-100', bow_st='25', cas='27', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PJSC819 = dict(name='BA Takahashi', citadel='105', bow_st='25', cas='25', cas_deck='27', outer='25', dd_cas='0', cas_t='0', bow_st_s='0')
-    PJSC829 = dict(name='Azuma B', citadel='178-144', bow_st='25', cas='27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0')
-    PJSC739 = dict(name='Suzuya', citadel='100-140', bow_st='25', cas='30-27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0')
-    PJSC749 = dict(name='Suzuya Golden', citadel='100-140', bow_st='25', cas='30-27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0')
+    PJSC829 = dict(name='Azuma B', citadel='178-144', bow_st='25', cas='27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0', dd_cas='0')
+    PJSC739 = dict(name='Suzuya', citadel='100-140', bow_st='25', cas='30-27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0', dd_cas='0')
+    PJSC749 = dict(name='Suzuya Golden', citadel='100-140', bow_st='25', cas='30-27', cas_deck='27', outer='27', cas_t='0', bow_st_s='0', dd_cas='0')
     #           ——————————————————    U.S.S.R    ——————————————————
     PRSC109 = dict(name='D.Donskoi', citadel='100', bow_st='25', cas='25', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='25-35')
     PRSC209 = dict(name='Riga', citadel='140', bow_st='25', cas='35', cas_deck='35', outer='0', dd_cas='0', cas_t='0', bow_st_s='40')
@@ -398,6 +430,23 @@ class EnumIX:
     PZSD109 = dict(name='Chung Mu', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PZSD719 = dict(name='Nan Ning', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
 
+    # Verified ship data for client 15.11
+    PBSB909 = dict(name='Marlborough B', citadel='381-261', bow_st='32', cas='32', cas_deck='32', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PGSB719 = dict(name='Friedrich Carl', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PISC739 = dict(name='La Spezia', citadel='150', bow_st='25', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC759 = dict(name='Suzuya VL', citadel='100-140', bow_st='25', cas='30-27', cas_deck='27', outer='27', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC769 = dict(name='Ōta', citadel='76', bow_st='16', cas='16', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC929 = dict(name='Chikuma Shō-Gō', citadel='145-100', bow_st='25', cas='27', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSB739 = dict(name='Sov. Rossiya', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PSSB709 = dict(name='Triunfante', citadel='0', bow_st='32', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PSSB919 = dict(name='Victoria B', citadel='375', bow_st='32', cas='70', cas_deck='45', outer='0', dd_cas='0', cas_t='0', bow_st_s='32-130')
+    PSSC729 = dict(name='Aragón', citadel='0', bow_st='25', cas='27', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PUSD709 = dict(name='Cayuga', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PVSD019 = dict(name='Nueva Esparta', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSC019 = dict(name='Tirfing', citadel='120', bow_st='25', cas='0', cas_deck='30', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PZSC919 = dict(name='Chao Heng', citadel='0', bow_st='25', cas='0', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PZSD729 = dict(name='Red Hare', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+
 class EnumVIII:
 
     # —————————————————— Tier 8 ——————————————————
@@ -413,7 +462,7 @@ class EnumVIII:
     PASB528 = dict(name='Alabama VL', citadel='274-168', bow_st='32', cas='32', cas_deck='38', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB538 = dict(name='Constellation', citadel='152', bow_st='27', cas='57', cas_deck='57', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB598 = dict(name='Massachusetts B', citadel='274-168', bow_st='32', cas='32', cas_deck='38', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
-    PASB708 = dict(name='Alabama ST', citadel='274-168', bow_st='32', cas='32', cas_deck='38', outer='32', cas_t='0', bow_st_s='0')
+    PASB708 = dict(name='Alabama ST', citadel='274-168', bow_st='32', cas='32', cas_deck='38', outer='32', cas_t='0', bow_st_s='0', dd_cas='0')
     PASB718 = dict(name='Tennessee', citadel='343-273', bow_st='32', cas='32', cas_deck='32', outer='35', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB808 = dict(name='N.Carolina CLR', citadel='305-165', bow_st='32', cas='32', cas_deck='38', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PASB818 = dict(name='Alabama B', citadel='274-168', bow_st='32', cas='32', cas_deck='38', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
@@ -605,6 +654,27 @@ class EnumVIII:
     PZSD598 = dict(name='Loyang B', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PZSD708 = dict(name='Zhuque', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PZSD718 = dict(name='Ship Smasha', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+
+    # Verified ship data for client 15.11
+    PASS208 = dict(name='Salmon', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PBSB908 = dict(name='Tywysog Cymru', citadel='381-235', bow_st='25', cas='32', cas_deck='32', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PBSB918 = dict(name='Lodestar', citadel='356-229', bow_st='32', cas='32', cas_deck='32', outer='0', dd_cas='0', cas_t='0', bow_st_s='32-64')
+    PBSS108 = dict(name='Sturdy', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PBSS508 = dict(name='Alliance', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PFSB918 = dict(name='Flandre\xa0B', citadel='350-275', bow_st='32', cas='32', cas_deck='32', outer='50', dd_cas='0', cas_t='0', bow_st_s='0')
+    PFSB928 = dict(name='Nuit Polaire', citadel='320-250', bow_st='32', cas='32', cas_deck='32', outer='32', dd_cas='0', cas_t='0', bow_st_s='0')
+    PFSD718 = dict(name='Hoche', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PGSS208 = dict(name='U-190', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PHSC708 = dict(name='Vrijheid', citadel='0', bow_st='16', cas='0', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PHSD708 = dict(name='Ph. van Almonde', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PISS108 = dict(name='Pietro Micca', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PJSS518 = dict(name='I-56', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSC818 = dict(name='Kiberpankov', citadel='100', bow_st='25', cas='25', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PRSS108 = dict(name='L-20', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PRSS508 = dict(name='S-189', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PVSD018 = dict(name='Cuauhtémoc', citadel='0', bow_st='0', cas='0', cas_deck='0', outer='0', dd_cas='19', cas_t='0', bow_st_s='0')
+    PWSC018 = dict(name='Kriti', citadel='102', bow_st='25', cas='25', cas_deck='27', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PZSD728 = dict(name='Datong', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
 class EnumVII:
     # —————————————————— Tier 7 ——————————————————
 
@@ -637,7 +707,7 @@ class EnumVII:
     PBSB517 = dict(name='Nelson', citadel='356-330', bow_st='26', cas='32', cas_deck='32', outer='32', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PBSB527 = dict(name='DOY', citadel='381-235', bow_st='26', cas='26', cas_deck='26', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PBSB537 = dict(name='Collingwood', citadel='318-305', bow_st='26', cas='26', cas_deck='26', outer='26', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
-    PBSB537 = dict(name='Renown 44', citadel='299-51', bow_st='26', cas='38', cas_deck='29', outer='26', dd_cas='0', cas_t='0', bow_st_s='26-102', bow_st_n='26-76')
+    PBSB547 = dict(name='Renown 44', citadel='229-51', bow_st='26', cas='38', cas_deck='29', outer='26', dd_cas='0', cas_t='0', bow_st_s='26-102', bow_st_n='26-76')
     PBSB717 = dict(name='Rodney', citadel='356-330', bow_st='26', cas='32', cas_deck='32', outer='32', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PBSB737 = dict(name='Royal Sovereign', citadel='152-330', bow_st='26', cas='152', cas_deck='26-38', outer='16', dd_cas='0', cas_t='0', bow_st_s='26-152', bow_st_n='26-102')
     PBSB747 = dict(name='Danu', citadel='381-235', bow_st='26', cas='26', cas_deck='26', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
@@ -704,10 +774,10 @@ class EnumVII:
     PISC107 = dict(name='Zara', citadel='150', bow_st='16', cas='30-25', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PISC507 = dict(name='Abruzzi', citadel='100', bow_st='16', cas='20', cas_deck='25', outer='30', dd_cas='0', cas_t='0', bow_st_s='30', bow_st_n='0')
     PISC517 = dict(name='F.Ferruccio', citadel='52', bow_st='16', cas='16-20', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
-    PISC607 = dict(name='Gorizia', citadel='150', bow_st='16', cas='30-25', cas_deck='25', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
+    PISC607 = dict(name='Gorizia', citadel='150', bow_st='16', cas='30-25', cas_deck='25', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0', outer='0')
     PISC707 = dict(name='F.Ferruccio Roma', citadel='52', bow_st='16', cas='16-20', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PISC717 = dict(name='Fiume', citadel='150', bow_st='16', cas='30-25', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
-    PISC897 = dict(name='AL Gorizia', citadel='150', bow_st='16', cas='30-25', cas_deck='25', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
+    PISC897 = dict(name='AL Gorizia', citadel='150', bow_st='16', cas='30-25', cas_deck='25', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0', outer='0')
     #           ——————————————————     Spain     ——————————————————
     PSSC107 = dict(name='Asturias', citadel='150', bow_st='16', cas='30-25', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='50', bow_st_n='50')
     #           ——————————————————  Netherlands  ——————————————————
@@ -763,6 +833,13 @@ class EnumVII:
     #           ——————————————————  Pan-America  ——————————————————
     #           ——————————————————    Pan-Asia   ——————————————————
     PZSD107 = dict(name='Gadjah Mada', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')   
+
+    # Verified ship data for client 15.11
+    PASC717 = dict(name='Honolulu', citadel='0', bow_st='16', cas='16', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC705 = dict(name='ARP Myōkō', citadel='102', bow_st='16', cas='25', cas_deck='32', outer='25', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC709 = dict(name='ARP Haguro', citadel='102', bow_st='16', cas='25', cas_deck='32', outer='25', dd_cas='0', cas_t='0', bow_st_s='0')
+    PVSD017 = dict(name='Marcílio Dias', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSC017 = dict(name='Hel', citadel='70', bow_st='0', cas='19', cas_deck='30', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     
 class EnumVI:    
     # —————————————————— Tier 6 ——————————————————
@@ -821,7 +898,7 @@ class EnumVI:
     PGSC106 = dict(name='Nurnberg', citadel='50', bow_st='16', cas='20', cas_deck='25', outer='19', dd_cas='0', cas_t='0', bow_st_s='20', bow_st_n='16-35')
     PGSC506 = dict(name='Spee', citadel='100', bow_st='16', cas='25', cas_deck='25', outer='25', dd_cas='0', cas_t='0', bow_st_s='19', bow_st_n='16-50')
     PGSC516 = dict(name='Leipzig', citadel='50-30', bow_st='16', cas='16', cas_deck='25', outer='16', dd_cas='0', cas_t='0', bow_st_s='20', bow_st_n='16-20')
-    PGSC576 = dict(name='HSF Spee', citadel='100', bow_st='16', cas='25', cas_deck='25', outer='25', dd_cas='0', cas_t='0', bow_st_s='19', bow_st_n='16-50')
+    PGSC706 = dict(name='HSF Spee', citadel='100', bow_st='16', cas='25', cas_deck='25', outer='25', dd_cas='0', cas_t='0', bow_st_s='19', bow_st_n='16-50')
     # PGSC = dict(name='', citadel='0', bow_st='0', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     #           ——————————————————      U.K.     ——————————————————
     PBSC106 = dict(name='Leander', citadel='100', bow_st='13', cas='16-100', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
@@ -891,6 +968,16 @@ class EnumVI:
     #           ——————————————————    Pan-Asia   ——————————————————
     PZSD106 = dict(name='Fu Shun', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     PZSD506 = dict(name='An Shan', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
+
+    # Verified ship data for client 15.11
+    PASS206 = dict(name='Cachalot', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='19', cas_t='0', bow_st_s='0')
+    PBSS106 = dict(name='Undine', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='25', cas_t='0', bow_st_s='0')
+    PGSS206 = dict(name='U-69', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='19', cas_t='0', bow_st_s='0')
+    PISS106 = dict(name='Foca', citadel='0', bow_st='13', cas='0', cas_deck='0', outer='0', dd_cas='16', cas_t='0', bow_st_s='0')
+    PRSS106 = dict(name='S-1', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='19', cas_t='0', bow_st_s='0')
+    PVSD016 = dict(name='Cervantes', citadel='0', bow_st='0', cas='0', cas_deck='0', outer='0', dd_cas='16', cas_t='0', bow_st_s='0')
+    PWSC016 = dict(name='Tre Kronor', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PZSS716 = dict(name='Xin Zhong Guo\xa014', citadel='0', bow_st='16', cas='0', cas_deck='0', outer='0', dd_cas='19', cas_t='0', bow_st_s='0')
 
 class EnumV:
     # —————————————————— Tier 5 ——————————————————
@@ -972,7 +1059,7 @@ class EnumV:
     #           ——————————————————  Pan-America  ——————————————————
     PVSC105 = dict(name='La Argentina', citadel='69', bow_st='13', cas='16', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='13-38-13')
     #           ——————————————————    Pan-Asia   ——————————————————
-    PISC505 = dict(name='Chong Qing', citadel='70', bow_st='13', cas='70-13', cas_deck='25-13', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='13-15-13')
+    PZSC105 = dict(name='Chong Qing', citadel='70', bow_st='13', cas='70-13', cas_deck='25-13', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='13-15-13')
 
     #       ——————————————————    DD    ——————————————————
 
@@ -1007,6 +1094,12 @@ class EnumV:
     #           ——————————————————  Pan-America  ——————————————————
     #           ——————————————————    Pan-Asia   —————————————————— 
     PZSD105 = dict(name='Jian Wei', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
+
+    # Verified ship data for client 15.11
+    PVSD015 = dict(name='Antioquia', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSC015 = dict(name='Kralj Petar I', citadel='70', bow_st='0', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSD205 = dict(name='Muavenet', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSD705 = dict(name='Kalmar', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     #
 class EnumIV:
     #  —————————————————— Tier 4 ——————————————————
@@ -1017,7 +1110,7 @@ class EnumIV:
     PASB004 = dict(name='Wyoming', citadel='279', bow_st='19', cas='19-165', cas_deck='19', outer='23', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='19-89')
     PASB013 = dict(name='Arkansas Beta', citadel='279', bow_st='19', cas='19-165', cas_deck='19', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='19-89')
     #           ——————————————————     Japan     ——————————————————
-    PJSB004 = dict(name='Myogi', citadel='178-203', bow_st='19', cas='19-152', cas_deck='25-19', outer='0', dd_cas='0', cas_t='0', bow_st_s='76', bow_st_n='19-76')
+    PJSB003 = dict(name='Myogi', citadel='178-203', bow_st='19', cas='19-152', cas_deck='25-19', outer='0', dd_cas='0', cas_t='0', bow_st_s='76', bow_st_n='19-76')
     PJSB008 = dict(name='Ishizuchi', citadel='203', bow_st='19', cas='19-152', cas_deck='38-19', outer='0', dd_cas='0', cas_t='0', bow_st_s='76', bow_st_n='19-76')
     #           ——————————————————    U.S.S.R    ——————————————————
     PRSB001 = dict(name='Nikolay I', citadel='270-175', bow_st='19', cas='75', cas_deck='35-50', outer='0', dd_cas='0', cas_t='0', bow_st_s='100-200', bow_st_n='19-200')
@@ -1066,7 +1159,7 @@ class EnumIV:
     PHSC104 = dict(name='De Ruyter', citadel='50', bow_st='13', cas='16', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
     #           ——————————————————     Europe    ——————————————————
     #           ——————————————————  Pan-America  ——————————————————
-    PVVSC104 = dict(name='Cordoba', citadel='57-76', bow_st='13', cas='0', cas_deck='19', outer='0', dd_cas='0', cas_t='0', bow_st_s='38', bow_st_n='13-38')
+    PVSC104 = dict(name='Cordoba', citadel='57-76', bow_st='13', cas='0', cas_deck='19', outer='0', dd_cas='0', cas_t='0', bow_st_s='38', bow_st_n='13-38')
     #           ——————————————————    Pan-Asia   ——————————————————
 
     #       ——————————————————    DD    ——————————————————
@@ -1094,6 +1187,10 @@ class EnumIV:
     #           ——————————————————  Pan-America  ——————————————————
     #           ——————————————————    Pan-Asia   ——————————————————
     PZSD104 = dict(name='Shen Yang', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='14', cas_t='0', bow_st_s='0', bow_st_n='0')
+
+    # Verified ship data for client 15.11
+    PVSD014 = dict(name='Serrano', citadel='0', bow_st='10', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PWSC014 = dict(name='Dragon', citadel='0', bow_st='13', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     
 class EnumIII:
     #  —————————————————— Tier 3 ——————————————————
@@ -1107,9 +1204,9 @@ class EnumIII:
     #           ——————————————————    U.S.S.R    ——————————————————
     PRSB103 = dict(name='Knyaz Sovorov', citadel='203', bow_st='16', cas='102', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='102-127', bow_st_n='102-127')
     #           ——————————————————    Germany    ——————————————————
-    PGSC103 = dict(name='Nassau', citadel='270-200', bow_st='16', cas='160', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='80-140', bow_st_n='16-120')
-    PGSC203 = dict(name='Von der Tann', citadel='250-200', bow_st='16', cas='16-150', cas_deck='16-25', outer='0', dd_cas='0', cas_t='0', bow_st_s='80-120', bow_st_n='16-100')
-    PGSC503 = dict(name='Konig Albert', citadel='350-265', bow_st='19', cas='170', cas_deck='20-30', outer='25', dd_cas='0', cas_t='0', bow_st_s='120-180', bow_st_n='19-180')
+    PGSB103 = dict(name='Nassau', citadel='270-200', bow_st='16', cas='160', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='80-140', bow_st_n='16-120')
+    PGSB203 = dict(name='Von der Tann', citadel='250-200', bow_st='16', cas='16-150', cas_deck='16-25', outer='0', dd_cas='0', cas_t='0', bow_st_s='80-120', bow_st_n='16-100')
+    PGSB503 = dict(name='Konig Albert', citadel='350-265', bow_st='16', cas='170', cas_deck='20-30', outer='25', dd_cas='0', cas_t='0', bow_st_s='120-180', bow_st_n='16-180')
     #           ——————————————————      U.K.     ——————————————————
     PBSB103 = dict(name='Bellerophon', citadel='229-254', bow_st='16', cas='16-254', cas_deck='19', outer='0', dd_cas='0', cas_t='0', bow_st_s='152-178', bow_st_n='127')
     PBSB203 = dict(name='Indefatigable', citadel='152', bow_st='16', cas='16-178', cas_deck='16', outer='0', dd_cas='0', cas_t='0', bow_st_s='64', bow_st_n='64')
@@ -1360,6 +1457,12 @@ class EnumEX:
     PRSD111 = dict(name='Zorky', citadel='0', bow_st='19', cas='0', cas_deck='25', outer='0', dd_cas='50', cas_t='0', bow_st_s='0')
     PWSD111 = dict(name='Dalarna', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
     PZSD111 = dict(name='Kunming', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+
+    # Verified ship data for client 15.11
+    PASA918 = dict(name='Hornet B', citadel='102', bow_st='19', cas='40', cas_deck='25', outer='0', dd_cas='0', cas_t='38-19', bow_st_s='0')
+    PGSD111 = dict(name='Z-57', citadel='0', bow_st='19', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSA718 = dict(name='Akagi', citadel='0', bow_st='0', cas='0', cas_deck='25', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
+    PJSC021 = dict(name='Kurama', citadel='150', bow_st='25', cas='30', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0')
 
 
     # P = dict(name='', citadel='0', bow_st='0', cas='0', cas_deck='0', outer='0', dd_cas='0', cas_t='0', bow_st_s='0', bow_st_n='0')
